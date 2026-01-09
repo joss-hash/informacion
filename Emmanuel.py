@@ -1,0 +1,7 @@
+print("Emmanuel Garcia lIbrado")
+print("FORTALEZAS-----Una de mis fortalezas es tener mucha creatividad, se gestionar mis tiempos, tambien soy una persona resiliente, siempre trato de buscar la solucion a los problemas, tengo inteligencia emocional, soy empatico, tengo autoconocimiento sobre mi, tambien tengo automotivacion ante las situaciones que se me presentan.   ")
+print("DEBILIDADES---- Una de mis debilidades son las cosquillas, el miedo al fracaso, la proscrastinacion, se me dificulta controlar el estres.")
+print("LOGROS----- Mis logros personales son ser la persona q soy ahlora mismo, tambien estoy agradecido a mis papas por haberme inculcado oficios en los cuales se de aue tratan y puedo trabajar de ellos, y dejar las drgs")
+print("MUSICA----- Me gustan todos los tipos de musica pero los que mas eh escuchado son los generos de cumbias sonideras, el regueton y corridos ")
+print("ARTISTAS FAVORITOS----- Baja nubes, sucia elegancia, pacifico k, santana 402, bajo perfil,  rara sustancia, under side, c-kan, tornillo, cartel de santa, jauria santa, santa grifa, gera mx, LOS BYBYS, LOS ASKIS, ")
+print("actividades que hiciste en vacaciones-------- Pase tiempo con mi familia y esstuve trabajando la mayor parte de las vacaciones, y saliendo con mis primos a jugar o echar bici   ")
